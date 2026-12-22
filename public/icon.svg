@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Sideout Volleyball Icon">
+  <rect width="512" height="512" rx="108" fill="#0F2544"/>
+  <!-- Court surface diamond hint -->
+  <rect x="66" y="66" width="380" height="380" rx="64" fill="#16355F" stroke="#2D5B94" stroke-width="6"/>
+  <!-- Volleyball emblem -->
+  <circle cx="256" cy="256" r="144" fill="#F8FAFC"/>
+  <path d="M256 112C194 112 140 151 120 206C166 196 226 202 276 232C274 176 268 134 256 112Z" fill="#E07A33"/>
+  <path d="M256 112C298 118 338 140 364 174C334 202 296 232 256 256C256 202 256 146 256 112Z" fill="#2563EB"/>
+  <path d="M120 206C106 248 114 298 142 338C178 310 218 282 256 256C214 232 162 214 120 206Z" fill="#1E40AF"/>
+  <path d="M142 338C172 378 218 400 268 399C280 356 286 306 256 256C216 282 178 310 142 338Z" fill="#F59E0B"/>
+  <path d="M268 399C324 395 374 358 392 304C350 288 302 272 256 256C274 304 282 356 268 399Z" fill="#E07A33"/>
+  <path d="M392 304C406 258 396 208 364 174C334 202 294 230 256 256C306 272 350 288 392 304Z" fill="#F8FAFC"/>
+  <!-- Crisp seam lines -->
+  <circle cx="256" cy="256" r="144" fill="none" stroke="#0F2544" stroke-width="14"/>
+  <path d="M120 206C174 200 226 218 256 256" fill="none" stroke="#0F2544" stroke-width="12" stroke-linecap="round"/>
+  <path d="M256 112C248 164 252 216 256 256" fill="none" stroke="#0F2544" stroke-width="12" stroke-linecap="round"/>
+  <path d="M364 174C328 212 290 236 256 256" fill="none" stroke="#0F2544" stroke-width="12" stroke-linecap="round"/>
+  <path d="M142 338C184 306 220 278 256 256" fill="none" stroke="#0F2544" stroke-width="12" stroke-linecap="round"/>
+  <path d="M268 399C282 346 274 294 256 256" fill="none" stroke="#0F2544" stroke-width="12" stroke-linecap="round"/>
+  <path d="M392 304C346 286 300 268 256 256" fill="none" stroke="#0F2544" stroke-width="12" stroke-linecap="round"/>
+</svg>

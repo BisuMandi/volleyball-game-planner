@@ -1,0 +1,6 @@
+{
+  "name": "Sideout — Volleyball Strategy & Practice Planner",
+  "description": "Offline-capable mobile-first volleyball coaching board with interactive rotations, overlap checking, auto-path arrows, and practice drill planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
